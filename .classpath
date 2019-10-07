@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="src" path="src"/>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/jre1.8.0_221"/>
+	<classpathentry kind="lib" path="E:/work/SM9/工程/JavaForSM9/lib/activation.jar"/>
+	<classpathentry kind="lib" path="E:/work/SM9/工程/JavaForSM9/lib/asm.jar"/>
+	<classpathentry kind="lib" path="E:/work/SM9/工程/JavaForSM9/lib/asm-attrs.jar"/>
+	<classpathentry kind="lib" path="E:/work/SM9/工程/JavaForSM9/lib/axis.jar"/>
+	<classpathentry kind="lib" path="E:/work/SM9/工程/JavaForSM9/lib/axis-ant.jar"/>
+	<classpathentry kind="lib" path="E:/work/SM9/工程/JavaForSM9/lib/commons-discovery-0.2.jar"/>
+	<classpathentry kind="lib" path="E:/work/SM9/工程/JavaForSM9/lib/commons-logging-1.0.4.jar"/>
+	<classpathentry kind="lib" path="E:/work/SM9/工程/JavaForSM9/lib/dom4j-1.6.1.jar"/>
+	<classpathentry kind="lib" path="E:/work/SM9/工程/JavaForSM9/lib/jaxrpc.jar"/>
+	<classpathentry kind="lib" path="E:/work/SM9/工程/JavaForSM9/lib/jna.jar"/>
+	<classpathentry kind="lib" path="E:/work/SM9/工程/JavaForSM9/lib/jstl.jar"/>
+	<classpathentry kind="lib" path="E:/work/SM9/工程/JavaForSM9/lib/log4j-1.2.8.jar"/>
+	<classpathentry kind="lib" path="E:/work/SM9/工程/JavaForSM9/lib/mail.jar"/>
+	<classpathentry kind="lib" path="E:/work/SM9/工程/JavaForSM9/lib/saaj.jar"/>
+	<classpathentry kind="lib" path="E:/work/SM9/工程/JavaForSM9/lib/standard.jar"/>
+	<classpathentry kind="lib" path="E:/work/SM9/工程/JavaForSM9/lib/wsdl4j-1.5.1.jar"/>
+	<classpathentry kind="lib" path="E:/work/SM9/工程/JavaForSM9/lib/xerces-2.6.2.jar"/>
+	<classpathentry kind="lib" path="E:/work/SM9/工程/JavaForSM9/lib/xml-apis.jar"/>
+	<classpathentry kind="lib" path="E:/work/SM9/工程/JavaForSM9/lib/XmlSchema-1.0.jar"/>
+	<classpathentry kind="output" path="bin"/>
+</classpath>
